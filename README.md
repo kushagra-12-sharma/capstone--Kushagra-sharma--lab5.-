@@ -38,5 +38,3 @@ Meaningful `alt` text on all images, `aria-label` on navs and icon links, labels
 1. Download or clone the repository.
 2. Open `index.html` in any browser (internet needed only for Google Fonts).
 
-## Screenshots
-Add `screenshot-desktop.png` and `screenshot-mobile.png` to this folder.
