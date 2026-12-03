@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dhaba Dash – Hot food from your city's best kitchens</title>
+  <meta name="description" content="Dhaba Dash is a food delivery app UI with restaurants, menu filters, offers and an order inquiry form.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="Dhaba Dash home">Dhaba<span>Dash</span></a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small" href="#contact">Sign up</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <h1>Hot food at your door in 30 minutes</h1>
+        <p>Order from 500+ local kitchens. Pay online, track your rider, and eat while it's still steaming.</p>
+        <form class="search-form" action="#restaurants" aria-label="Find food near you">
+          <label for="loc">Delivery location</label>
+          <input id="loc" type="text" placeholder="Sector 47, Sohna" required>
+          <label for="cat">Cuisine</label>
+          <select id="cat">
+            <option>All cuisines</option><option>North Indian</option><option>Street food</option><option>Pizza</option><option>Desserts</option>
+          </select>
+          <button class="btn" type="submit">Find food</button>
+        </form>
+      </div>
+      <img class="hero-img" src="images/hero-thali.svg" alt="Illustration of a steel thali with five bowls of curries and dal" width="520" height="480">
+    </section>
+
+    <section class="section" id="categories" aria-labelledby="cat-h">
+      <h2 id="cat-h">What are you craving?</h2>
+      <ul class="chips">
+        <li><a href="#menu">Thali</a></li><li><a href="#menu">Biryani</a></li><li><a href="#menu">Pizza</a></li>
+        <li><a href="#menu">Burgers</a></li><li><a href="#menu">Momos</a></li><li><a href="#menu">Chaat</a></li><li><a href="#menu">Desserts</a></li>
+      </ul>
+    </section>
+
+    <section class="section" id="restaurants" aria-labelledby="rest-h">
+      <h2 id="rest-h">Popular restaurants near you</h2>
+      <div class="grid grid-4">
+        <article class="card">
+          <img src="images/r1.svg" alt="Colourful plate of curry and rice from Punjabi Rasoi" loading="lazy">
+          <div class="card-body"><h3>Punjabi Rasoi</h3><p>North Indian, Thali</p><p class="meta"><span class="rating">4.7 ★</span> 25 min · ₹300 for two</p></div>
+        </article>
+        <article class="card">
+          <img src="images/r2.svg" alt="Stacked burger plate from Burger Barn" loading="lazy">
+          <div class="card-body"><h3>Burger Barn</h3><p>Burgers, Fast food</p><p class="meta"><span class="rating">4.5 ★</span> 20 min · ₹250 for two</p></div>
+        </article>
+        <article class="card">
+          <img src="images/r3.svg" alt="Plate of momos with red chutney from Momo Mandir" loading="lazy">
+          <div class="card-body"><h3>Momo Mandir</h3><p>Momos, Chinese</p><p class="meta"><span class="rating">4.6 ★</span> 30 min · ₹200 for two</p></div>
+        </article>
+        <article class="card">
+          <img src="images/r4.svg" alt="Spiced biryani and raita from Dum Biryani House" loading="lazy">
+          <div class="card-body"><h3>Dum Biryani House</h3><p>Biryani, Mughlai</p><p class="meta"><span class="rating">4.8 ★</span> 35 min · ₹400 for two</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="menu" aria-labelledby="menu-h">
+      <h2 id="menu-h">Today's menu</h2>
+      <div class="menu-layout">
+        <aside class="filters" aria-label="Menu filters">
+          <form>
+            <fieldset><legend>Diet</legend>
+              <label><input type="radio" name="diet" checked> All</label>
+              <label><input type="radio" name="diet"> Veg</label>
+              <label><input type="radio" name="diet"> Non-veg</label>
+            </fieldset>
+            <fieldset><legend>Price</legend>
+              <label><input type="checkbox"> Under ₹150</label>
+              <label><input type="checkbox"> ₹150 – ₹300</label>
+              <label><input type="checkbox"> Above ₹300</label>
+            </fieldset>
+            <fieldset><legend>Rating</legend>
+              <label><input type="checkbox"> 4.0 and above</label>
+              <label><input type="checkbox"> Fast delivery</label>
+            </fieldset>
+          </form>
+        </aside>
+        <div class="grid grid-3">
+          <article class="card dish"><img src="images/d1.svg" alt="Paneer butter masala in a bowl" loading="lazy"><div class="card-body"><h3>Paneer Butter Masala</h3><p>Creamy tomato gravy with soft paneer.</p><p class="price">₹260 <button class="btn btn-small" type="button">Add to cart</button></p></div></article>
+          <article class="card dish"><img src="images/d2.svg" alt="Double cheese burger with fries" loading="lazy"><div class="card-body"><h3>Double Cheese Burger</h3><p>Two patties, melted cheese, house sauce.</p><p class="price">₹189 <button class="btn btn-small" type="button">Add to cart</button></p></div></article>
+          <article class="card dish"><img src="images/d3.svg" alt="Steamed veg momos with chutney" loading="lazy"><div class="card-body"><h3>Steamed Veg Momos</h3><p>Eight pieces with fiery red chutney.</p><p class="price">₹120 <button class="btn btn-small" type="button">Add to cart</button></p></div></article>
+          <article class="card dish"><img src="images/d4.svg" alt="Chicken dum biryani with raita" loading="lazy"><div class="card-body"><h3>Chicken Dum Biryani</h3><p>Slow-cooked basmati with whole spices.</p><p class="price">₹340 <button class="btn btn-small" type="button">Add to cart</button></p></div></article>
+          <article class="card dish"><img src="images/d5.svg" alt="Margherita pizza with basil" loading="lazy"><div class="card-body"><h3>Margherita Pizza</h3><p>Wood-fired crust, mozzarella and basil.</p><p class="price">₹279 <button class="btn btn-small" type="button">Add to cart</button></p></div></article>
+          <article class="card dish"><img src="images/d6.svg" alt="Plate of gulab jamun in syrup" loading="lazy"><div class="card-body"><h3>Gulab Jamun (4 pcs)</h3><p>Warm, soft and soaked in cardamom syrup.</p><p class="price">₹99 <button class="btn btn-small" type="button">Add to cart</button></p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section offers" id="offers" aria-labelledby="off-h">
+      <h2 id="off-h">Offers you can use today</h2>
+      <ul class="grid grid-3 offer-list">
+        <li><strong>40% off your first order</strong> Use code <b>DASH40</b> on orders above ₹199.</li>
+        <li><strong>Free delivery</strong> On every order above ₹299 from partner restaurants.</li>
+        <li><strong>Buy 1 Get 1 on desserts</strong> Every Friday after 7 PM.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="reviews" aria-labelledby="rev-h">
+      <h2 id="rev-h">What customers say</h2>
+      <div class="grid grid-3">
+        <article class="review"><img src="images/a1.svg" alt="Avatar of Simran" width="56" height="56"><blockquote>Arrived hot and ten minutes early. The tracking map is spot on.</blockquote><p>Simran, Gurugram</p></article>
+        <article class="review"><img src="images/a2.svg" alt="Avatar of Jatin" width="56" height="56"><blockquote>Filters make it easy to find veg options under budget. Great offers too.</blockquote><p>Jatin, Sohna</p></article>
+        <article class="review"><img src="images/a3.svg" alt="Avatar of Priya" width="56" height="56"><blockquote>Support fixed a missing item in two minutes. I'm staying with Dhaba Dash.</blockquote><p>Priya, Faridabad</p></article>
+      </div>
+    </section>
+
+    <section class="section faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Quick answers</h2>
+      <details><summary>How fast is delivery?</summary><p>Most orders arrive in 25–40 minutes, depending on distance and kitchen load.</p></details>
+      <details><summary>Can I cancel an order?</summary><p>Yes, within 2 minutes of placing it, before the kitchen starts cooking.</p></details>
+      <details><summary>Which payment methods work?</summary><p>UPI, cards, net banking and cash on delivery.</p></details>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="con-h">
+      <h2 id="con-h">Partner with us or get help</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="topic">I am a</label>
+        <select id="topic" name="topic" required><option value="">Choose one</option><option>Customer</option><option>Restaurant owner</option><option>Delivery partner</option></select>
+        <label for="msg">Message</label>
+        <textarea id="msg" name="msg" rows="4" placeholder="How can we help?" required></textarea>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-cols">
+      <div><a class="logo" href="#top">Dhaba<span>Dash</span></a><p>Fresh food from local kitchens, delivered fast.</p></div>
+      <nav aria-label="Footer navigation"><h2>Explore</h2><ul><li><a href="#restaurants">Restaurants</a></li><li><a href="#menu">Menu</a></li><li><a href="#offers">Offers</a></li></ul></nav>
+      <address><h2>Contact</h2><a href="mailto:hello@dhabadash.example">hello@dhabadash.example</a><br><a href="tel:+911800000000">1800 000 000</a></address>
+      <div><h2>Follow us</h2>
+        <ul class="social">
+          <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a></li>
+          <li><a href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4L4 20"/></svg></a></li>
+          <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 Dhaba Dash. A student project for Web Dev I.</p>
+  </footer>
+</body>
+</html>
